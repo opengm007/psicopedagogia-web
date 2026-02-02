@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #7aa6a0 ;/* seccion*/
+  background-color: #7aa6a0; /* verde suave */
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color:  #004999;
+}
+
+ul {
+  color:  black;
+}
+
+p {
+  font-size: 18px;
+  color: black;
+}
+
+
+header {
+  background-color: white;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+main {
+  margin-top: 20px;
+}
+
+
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #666;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: white ;
+  color: #green;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 20px;
+}
+
+.btn:hover {
+  background-color: #004999;
+  color: white;
+}
+a {
+  color: #0066cc;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+button {
+  padding: 14px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #004999;
+}

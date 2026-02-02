@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi primera web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+  const form = document.querySelector("form");
+  const mensaje = document.getElementById("mensaje-exito");
+
+  form.addEventListener("submit", function() {
+    mensaje.style.display = "block";
+  });
+
+
+
+  const form = document.getElementById("form-whatsapp");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+    const email = document.getElementById("email").value;
+    const mensaje = document.getElementById("mensaje").value;
+
+    const texto = `Hola, mi nombre es ${nombre}.
+Mi email es ${email}.
+Consulta: ${mensaje}`;
+
+    const telefono = "5493516502706"; // REEMPLAZAR
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(texto)}`;
+
+    window.open(url, "_blank");
+  });
+
+
+
+</script>
+
+
+<body>
+<header>
+  <h1>Psicopedagogía Integral</h1>
+<p>Acompañamiento en dificultades de aprendizaje</p>
+<a href="https://wa.me/5493516502706" target="_blank" class="btn">
+  Consultas por WhatsApp
+</a>
+
+
+</header>
+
+<main>
+  <section>
+  <h2>Sobre mí</h2>
+  <p>
+    Soy psicopedagoga, especializada en el acompañamiento de niños,
+    adolescentes y adultos con dificultades de aprendizaje.
+    Trabajo de manera personalizada, en un espacio de confianza y escucha.
+  </p>
+</section>
+
+
+  <section>
+  <h2>Servicios</h2>
+  <ul>
+    <li>Evaluación psicopedagógica</li>
+    <li>Apoyo escolar</li>
+    <li>Dificultades de aprendizaje</li>
+    <li>Orientación a familias</li>
+    <li>Trabajo con escuelas</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Modalidad de atención</h2>
+  <p>
+    Atención presencial y online.
+    Turnos con coordinación previa.
+  </p>
+</section>
+
+
+<section>
+  <h2>Solicitar turno o consulta</h2>
+
+
+ <form action="https://formspree.io/f/xkozbapj" method="POST">
+
+  <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+  <input type="email" name="email" placeholder="Tu email" required>
+
+  <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+
+  <button type="submit">Enviar</button>
+
+
+<p id="mensaje-exito" style="display:none; color: green;">
+  ¡Mensaje enviado! Te responderé pronto 🙂
+</p>
+
+
+
+</form>
+
+
+</section>
+
+
+</main>
+
+<footer>
+ <p>Contacto: <a href="https://instagram.com/opengm007">Eleonora.e.blanco@gmail.com</a></p>
+
+</footer>
+
+</body>
+</html>
